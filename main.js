@@ -83,9 +83,12 @@ function progressbar() {
             asset.addEventListener('load', assetLoaded);
             asset.addEventListener('error', assetLoaded); // Count errors too
         }
-    });
-
-  
-});
-
+    }
 }
+
+function start() {
+    logo();
+    progressbar();
+}
+
+start();

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Game</title>
+
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: #000;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+
+    /* HUD overlay */
+    #hud {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 10;
+      background: rgba(0, 0, 0, 0.55);
+      padding: 10px 15px;
+      border-radius: 8px;
+      font-size: 14px;
+      line-height: 1.4;
+      box-shadow: 0 0 10px rgba(0,0,0,0.4);
+    }
+
+    #hud div {
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HUD Overlay -->
+  <div id="hud">
+    <div>Player: <span id="player-name">Loading...</span></div>
+    <div>Position: <span id="player-pos">0, 0, 0</span></div>
+  </div>
+
+  <!-- Three.js -->
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+
+  <!-- Backend API wrapper -->
+  <script type="module" src="api.js"></script>
+
+  <!-- Gameplay logic -->
+  <script type="module" src="game.js"></script>
+
+</body>
+</html>

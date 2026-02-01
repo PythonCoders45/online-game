@@ -1,3 +1,6 @@
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+// Loader with centered logo and progress bar   
 function logo() {
     var logo = document.createElement('img');
     logo.src = "logo.png";
